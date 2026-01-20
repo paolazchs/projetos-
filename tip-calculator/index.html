@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body oninput="calcularTip()">
+
+    <main>
+        <h1>Calculadora de Gorjeta</h1>
+        
+        <label>Valor da Conta:</label>
+        <input type="number" id="valorConta" placeholder="0.00">
+        
+        <label>Gorjeta (%):</label>
+        <input type="number" id="porcentagem" placeholder="15">
+        
+        <p>Gorjeta: R$ <span id="valorGorjeta">0.00</span></p>
+        <p>Total: R$ <span id="valorTotal">0.00</span></p>
+        
+        <label>Dividir entre quantas pessoas:</label>
+        <input type="number" id="pessoas" placeholder="1" min="1">
+        
+        <p>Cada pessoa paga: R$ <span id="porPessoa"> </span></p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
